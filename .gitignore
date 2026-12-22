@@ -1,0 +1,11 @@
+# Runtime data ของเครื่องผู้ใช้ (มีข้อมูลร้าน/รายชื่อผู้รับ/การตั้งค่า — ห้ามเก็บใน Git)
+data/
+
+# Portable Node runtime (ไฟล์ใหญ่ ~91 MB — ไม่เก็บใน Git)
+runtime/node/node.exe
+
+# ไฟล์ชั่วคราว / ระบบปฏิบัติการ
+*.tmp-*
+Thumbs.db
+desktop.ini
+.DS_Store

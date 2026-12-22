@@ -1,0 +1,332 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024" role="img" aria-labelledby="title desc">
+  <title id="title">Beluga Post &amp; Copy Center</title>
+  <desc id="desc">เบลูกาขาวพ่นแสตมป์และจดหมายบนคลื่นทะเลสีฟ้า เชื่อมกับปึกกระดาษถ่ายเอกสารและคลิปหนีบสีกรมท่าบนพื้นคอรัล — สัญลักษณ์ของ Beluga Post &amp; Copy Center</desc>
+  <defs>
+    <clipPath id="tileClip"><path d="M -20 -20 H 1044 V 1044 H -20 Z"/></clipPath>
+    <clipPath id="oceanClip"><path d="M -40 -40 H 1064 V 300 C 930 350 810 366 706 400 C 606 434 538 486 490 552 C 446 612 398 676 330 720 C 268 760 188 778 108 778 C 56 778 8 770 -40 760 Z"/></clipPath>
+    <clipPath id="whaleClip"><path d="M 36 240 C 32 260 40 284 62 300 C 68 305 74 310 80 315 C 82 344 92 365 108 384 C 128 420 172 444 230 451 C 286 458 336 444 374 420 C 398 404 418 374 432 344 C 440 326 446 306 447 290 C 450 276 447 263 438 257 C 426 250 414 252 404 245 C 396 224 368 210 340 214 C 302 218 264 242 228 274 C 200 300 170 318 148 315 C 163 296 167 264 160 238 C 142 251 120 265 97 273 C 78 262 54 254 36 240 Z"/></clipPath>
+    <clipPath id="topSheetClip"><path d="M 429.97 736.07 Q 406.00 726.00 429.22 714.30 L 648.78 603.70 Q 672.00 592.00 696.12 601.71 L 945.88 702.29 Q 970.00 712.00 947.03 724.18 L 728.97 839.82 Q 706.00 852.00 682.03 841.93 Z"/></clipPath>
+
+    <!-- backgrounds -->
+    <linearGradient id="coralBase" x1="0" y1="0" x2="0.85" y2="1">
+      <stop offset="0" stop-color="#FF9C7D"/>
+      <stop offset="0.38" stop-color="#FF7B5F"/>
+      <stop offset="0.72" stop-color="#F86148"/>
+      <stop offset="1" stop-color="#EC4E37"/>
+    </linearGradient>
+    <linearGradient id="coralBlob" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFA489" stop-opacity="0.88"/>
+      <stop offset="1" stop-color="#FF8A6E" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="oceanGrad" x1="0" y1="0" x2="0.78" y2="1">
+      <stop offset="0" stop-color="#0A4A80"/>
+      <stop offset="0.28" stop-color="#0D6592"/>
+      <stop offset="0.55" stop-color="#1791B1"/>
+      <stop offset="0.8" stop-color="#3CB9C9"/>
+      <stop offset="1" stop-color="#69D3D8"/>
+    </linearGradient>
+    <radialGradient id="oceanLight" cx="62%" cy="46%" r="48%">
+      <stop offset="0" stop-color="#8AE8E5" stop-opacity="0.45"/>
+      <stop offset="0.55" stop-color="#4FC8D4" stop-opacity="0.16"/>
+      <stop offset="1" stop-color="#4FC8D4" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="paleWaveGrad" x1="0.15" y1="0" x2="0.9" y2="1">
+      <stop offset="0" stop-color="#9CE9E5"/>
+      <stop offset="0.5" stop-color="#7BDCE0"/>
+      <stop offset="1" stop-color="#57CCD9"/>
+    </linearGradient>
+    <linearGradient id="paleWave2Grad" x1="0" y1="0" x2="0.8" y2="1">
+      <stop offset="0" stop-color="#E0FBF5" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#A8ECE8" stop-opacity="0.1"/>
+    </linearGradient>
+    <linearGradient id="ribbonGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="0.58" stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#EFFBFB"/>
+    </linearGradient>
+    <linearGradient id="flowGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#DFF9F8" stop-opacity="0.25"/>
+      <stop offset="0.45" stop-color="#E3FAFA" stop-opacity="0.9"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0.96"/>
+    </linearGradient>
+
+    <!-- whale -->
+    <linearGradient id="whaleWhite" x1="0.1" y1="0" x2="0.9" y2="1">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="0.62" stop-color="#FDFEFF"/>
+      <stop offset="1" stop-color="#EFFAFA"/>
+    </linearGradient>
+    <linearGradient id="bellyGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#D4F3EE"/>
+      <stop offset="0.55" stop-color="#BDEBE7"/>
+      <stop offset="1" stop-color="#9CDFDD"/>
+    </linearGradient>
+    <linearGradient id="flipperGrad" x1="0.1" y1="0" x2="0.9" y2="1">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="0.6" stop-color="#F8FEFE"/>
+      <stop offset="1" stop-color="#CFF0EC"/>
+    </linearGradient>
+    <linearGradient id="spoutGrad" x1="0.2" y1="1" x2="0.8" y2="0">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="0.55" stop-color="#DFF8F7"/>
+      <stop offset="1" stop-color="#A9E6E7" stop-opacity="0.75"/>
+    </linearGradient>
+
+    <!-- envelopes / stamps -->
+    <linearGradient id="envelopeGrad" x1="0.1" y1="0" x2="0.9" y2="1">
+      <stop offset="0" stop-color="#FF8469"/>
+      <stop offset="0.55" stop-color="#F8664D"/>
+      <stop offset="1" stop-color="#EF4F38"/>
+    </linearGradient>
+    <linearGradient id="stampInner" x1="0.1" y1="0" x2="0.9" y2="1">
+      <stop offset="0" stop-color="#FF7E63"/>
+      <stop offset="1" stop-color="#F0563E"/>
+    </linearGradient>
+
+    <!-- papers -->
+    <linearGradient id="paperTopFace" x1="0.12" y1="0" x2="0.88" y2="1">
+      <stop offset="0" stop-color="#FFFDF4"/>
+      <stop offset="0.5" stop-color="#FFF7E8"/>
+      <stop offset="1" stop-color="#FFEACF"/>
+    </linearGradient>
+    <linearGradient id="beamGrad" x1="0.2" y1="0" x2="0.8" y2="1">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.52"/>
+      <stop offset="0.55" stop-color="#F6FEFD" stop-opacity="0.24"/>
+      <stop offset="1" stop-color="#DFF8F7" stop-opacity="0.06"/>
+    </linearGradient>
+
+    <!-- scanner bar -->
+    <linearGradient id="barGrad" x1="0.15" y1="0" x2="0.8" y2="1">
+      <stop offset="0" stop-color="#2E62A0"/>
+      <stop offset="0.42" stop-color="#184777"/>
+      <stop offset="0.78" stop-color="#0E3158"/>
+      <stop offset="1" stop-color="#0A2444"/>
+    </linearGradient>
+    <linearGradient id="barTop" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#9AC6F0" stop-opacity="0.7"/>
+      <stop offset="1" stop-color="#9AC6F0" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="mintStrip" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#D9FFF4"/>
+      <stop offset="0.5" stop-color="#A5F4E4"/>
+      <stop offset="1" stop-color="#7CE6D1"/>
+    </linearGradient>
+    <linearGradient id="clipGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2C5E99"/>
+      <stop offset="0.45" stop-color="#1B4A80"/>
+      <stop offset="1" stop-color="#123762"/>
+    </linearGradient>
+
+    <filter id="blur28" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="28"/></filter>
+    <filter id="blur16" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="16"/></filter>
+    <filter id="blur10" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="10"/></filter>
+    <filter id="blur6" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="6"/></filter>
+    <filter id="blur3" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="3"/></filter>
+    <filter id="softShadow" x="-30%" y="-30%" width="170%" height="170%">
+      <feDropShadow dx="0" dy="10" stdDeviation="10" flood-color="#7A1A10" flood-opacity="0.28"/>
+    </filter>
+  </defs>
+
+  <g clip-path="url(#tileClip)">
+    <!-- ===== bases ===== -->
+    <rect x="-40" y="-40" width="1104" height="1104" fill="url(#coralBase)"/>
+    <path d="M -40 842 C 92 836 190 878 250 950 C 282 990 300 1034 310 1064 H -40 Z" fill="url(#coralBlob)"/>
+    <path d="M 1064 742 C 956 800 884 900 842 1064 H 1064 Z" fill="#E34630" opacity="0.32"/>
+
+    <!-- ocean -->
+    <path d="M -40 -40 H 1064 V 300 C 930 350 810 366 706 400 C 606 434 538 486 490 552 C 446 612 398 676 330 720 C 268 760 188 778 108 778 C 56 778 8 770 -40 760 Z" fill="url(#oceanGrad)"/>
+    <g clip-path="url(#oceanClip)">
+      <rect x="-40" y="-40" width="1104" height="1104" fill="url(#oceanLight)"/>
+      <!-- bottom-left lighter water lobe -->
+      <ellipse cx="70" cy="700" rx="290" ry="118" fill="#6BD8DC" opacity="0.46"/>
+      <path d="M -40 548 C 104 626 226 676 356 664 C 420 658 478 622 530 574" fill="none" stroke="#8FE9E7" stroke-opacity="0.38" stroke-width="34" stroke-linecap="round" filter="url(#blur6)"/>
+      <path d="M -30 706 C 92 748 210 760 316 728 C 388 704 442 660 494 610" fill="none" stroke="#B9F3EE" stroke-opacity="0.32" stroke-width="20" stroke-linecap="round"/>
+      <!-- top-right pale wave -->
+      <path d="M 604 -40 H 1064 V 208 C 950 260 856 302 760 346 C 682 382 614 422 552 474 C 582 360 604 190 604 -40 Z" fill="url(#paleWaveGrad)" opacity="0.94"/>
+      <path d="M 812 -40 H 1064 V 102 C 992 150 922 196 864 250 C 876 158 858 56 812 -40 Z" fill="url(#paleWave2Grad)"/>
+      <!-- thin luminous edge on pale wave -->
+      <path d="M 604 -40 C 604 190 582 360 552 474" fill="none" stroke="#C9F7F2" stroke-opacity="0.3" stroke-width="5"/>
+    </g>
+
+    <!-- flow from whale toward papers (behind everything else) -->
+    <path d="M 96 388 C 104 484 190 562 316 622 C 394 660 454 692 522 722 C 566 741 612 744 664 736"
+          fill="none" stroke="#DDF8F7" stroke-opacity="0.5" stroke-width="34" stroke-linecap="round" filter="url(#blur3)"/>
+    <path d="M 98 400 C 114 488 200 558 314 612 C 384 644 446 684 514 714 C 546 728 578 736 612 738"
+          fill="none" stroke="#FFFFFF" stroke-opacity="0.78" stroke-width="12" stroke-linecap="round"/>
+    <path d="M 76 328 C 68 420 96 502 158 560"
+          fill="none" stroke="#CFF4F3" stroke-opacity="0.34" stroke-width="10" stroke-linecap="round"/>
+
+    <!-- ===== main white wave ribbon along the ocean/coral boundary ===== -->
+    <path d="M 1064 298 C 930 346 810 364 706 398 C 606 432 536 484 488 552 C 460 592 450 638 464 680 C 476 712 504 734 552 744" fill="none" stroke="url(#ribbonGrad)" stroke-width="62" stroke-linecap="round" stroke-linejoin="round"/>
+    <!-- subtle cool edge under the ribbon -->
+    <path d="M 1064 298 C 930 346 810 364 706 398 C 606 432 536 484 488 552 C 460 592 450 638 464 680 C 476 712 504 734 552 744" fill="none" stroke="#D8F4F4" stroke-opacity="0.55" stroke-width="70" stroke-linecap="round" stroke-linejoin="round" opacity="0.16"/>
+
+    <!-- ===== beluga whale ===== -->
+    <g>
+      <!-- soft glow behind whale -->
+      <ellipse cx="255" cy="360" rx="190" ry="115" fill="#B7F0EE" opacity="0.18" filter="url(#blur28)" transform="rotate(-14 255 360)"/>
+      <!-- body -->
+      <path d="M 36 240 C 32 260 40 284 62 300 C 68 305 74 310 80 315 C 82 344 92 365 108 384 C 128 420 172 444 230 451 C 286 458 336 444 374 420 C 398 404 418 374 432 344 C 440 326 446 306 447 290 C 450 276 447 263 438 257 C 426 250 414 252 404 245 C 396 224 368 210 340 214 C 302 218 264 242 228 274 C 200 300 170 318 148 315 C 163 296 167 264 160 238 C 142 251 120 265 97 273 C 78 262 54 254 36 240 Z" fill="url(#whaleWhite)"/>
+      <g clip-path="url(#whaleClip)">
+        <path d="M 70 314 C 92 386 178 436 268 442 C 342 446 400 392 446 300 L 474 520 L 240 520 L 60 440 Z" fill="url(#bellyGrad)" opacity="0.95"/>
+        <!-- soft light on forehead -->
+        <ellipse cx="336" cy="250" rx="66" ry="30" fill="#FFFFFF" opacity="0.6" filter="url(#blur10)" transform="rotate(-18 336 250)"/>
+        <!-- subtle cool reflection along lower belly -->
+        <path d="M 84 326 C 106 402 188 448 274 452 C 346 456 404 402 446 312" fill="none" stroke="#FFFFFF" stroke-opacity="0.38" stroke-width="10"/>
+      </g>
+      <!-- flipper -->
+      <path d="M 336 420 C 362 426 386 446 388 474 C 388 498 362 516 330 523 C 336 495 334 460 316 432 Z" fill="url(#flipperGrad)" stroke="#BFE7E5" stroke-opacity="0.5" stroke-width="3"/>
+      <g clip-path="url(#whaleClip)"></g>
+      <path d="M 346 450 C 372 464 386 482 378 500 C 370 512 352 518 336 521 C 350 502 355 476 346 450 Z" fill="#C7ECE8" opacity="0.72"/>
+      <!-- eye -->
+      <circle cx="338" cy="313" r="13.5" fill="#0E3A66"/>
+      <circle cx="334" cy="317" r="8" fill="#1B5B93" opacity="0.65"/>
+      <circle cx="342.5" cy="307.5" r="4.4" fill="#FFFFFF"/>
+      <!-- smile -->
+      <path d="M 356 322 C 384 337 417 330 441 303" fill="none" stroke="#124A7B" stroke-width="7.2" stroke-linecap="round"/>
+      <path d="M 441 303 C 444 299 446 295 447 291" fill="none" stroke="#124A7B" stroke-width="6" stroke-linecap="round" opacity="0.85"/>
+
+      <!-- spout -->
+      <path d="M 316 212 C 298 178 268 150 228 132 C 272 130 312 154 340 198 Z" fill="url(#spoutGrad)" opacity="0.92"/>
+      <path d="M 330 214 C 318 170 290 114 254 72 C 302 94 340 150 352 206 Z" fill="url(#spoutGrad)"/>
+      <path d="M 346 213 C 354 178 378 146 412 124 C 388 152 370 184 362 216 Z" fill="#F6FEFD" opacity="0.96"/>
+      <circle cx="260" cy="92" r="7.5" fill="#E9FBFA"/>
+      <circle cx="296" cy="56" r="5" fill="#DFF8F7"/>
+      <circle cx="354" cy="70" r="6" fill="#D9F7F6"/>
+      <circle cx="392" cy="94" r="4.6" fill="#E8FBFA"/>
+      <circle cx="224" cy="144" r="4" fill="#D6F5F4" opacity="0.9"/>
+      <circle cx="414" cy="112" r="3.2" fill="#E8FBFA" opacity="0.85"/>
+    </g>
+
+    <!-- ===== envelopes & stamps ===== -->
+    <g>
+      
+      <g transform="translate(478 100) rotate(-12)">
+        <rect x="-37.0" y="-43.0" width="74" height="86" rx="8" fill="#FFF7E8"/>
+        <circle cx="-25.0" cy="-43.0" r="5.4" fill="#FFF7E8"/><circle cx="-25.0" cy="43.0" r="5.4" fill="#FFF7E8"/><circle cx="-12.5" cy="-43.0" r="5.4" fill="#FFF7E8"/><circle cx="-12.5" cy="43.0" r="5.4" fill="#FFF7E8"/><circle cx="0.0" cy="-43.0" r="5.4" fill="#FFF7E8"/><circle cx="0.0" cy="43.0" r="5.4" fill="#FFF7E8"/><circle cx="12.5" cy="-43.0" r="5.4" fill="#FFF7E8"/><circle cx="12.5" cy="43.0" r="5.4" fill="#FFF7E8"/><circle cx="25.0" cy="-43.0" r="5.4" fill="#FFF7E8"/><circle cx="25.0" cy="43.0" r="5.4" fill="#FFF7E8"/><circle cx="-37.0" cy="-31.0" r="5.4" fill="#FFF7E8"/><circle cx="37.0" cy="-31.0" r="5.4" fill="#FFF7E8"/><circle cx="-37.0" cy="-15.5" r="5.4" fill="#FFF7E8"/><circle cx="37.0" cy="-15.5" r="5.4" fill="#FFF7E8"/><circle cx="-37.0" cy="0.0" r="5.4" fill="#FFF7E8"/><circle cx="37.0" cy="0.0" r="5.4" fill="#FFF7E8"/><circle cx="-37.0" cy="15.5" r="5.4" fill="#FFF7E8"/><circle cx="37.0" cy="15.5" r="5.4" fill="#FFF7E8"/><circle cx="-37.0" cy="31.0" r="5.4" fill="#FFF7E8"/><circle cx="37.0" cy="31.0" r="5.4" fill="#FFF7E8"/>
+        
+      <rect x="-27.0" y="-33.0" width="54" height="66" rx="5" fill="url(#stampInner)"/>
+      <rect x="-17.8" y="-16.2" width="35.6" height="30.4" rx="3.4" fill="#FFF7E8"/>
+      <path d="M -13.8 -12.2 L 0 1.4 L 13.8 -12.2" fill="none" stroke="#D94A34" stroke-width="3.6" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M -13.8 10.2 L -2 -1.0 M 13.8 10.2 L 2 -1.0" fill="none" stroke="#E45840" stroke-width="2.6" stroke-linecap="round" opacity=".85"/>
+    
+      </g>
+      
+      <g transform="translate(600 72) rotate(9)">
+        <rect x="-29.0" y="-35.0" width="58" height="70" rx="8" fill="#FFF7E8"/>
+        <circle cx="-17.0" cy="-35.0" r="5.4" fill="#FFF7E8"/><circle cx="-17.0" cy="35.0" r="5.4" fill="#FFF7E8"/><circle cx="-5.7" cy="-35.0" r="5.4" fill="#FFF7E8"/><circle cx="-5.7" cy="35.0" r="5.4" fill="#FFF7E8"/><circle cx="5.7" cy="-35.0" r="5.4" fill="#FFF7E8"/><circle cx="5.7" cy="35.0" r="5.4" fill="#FFF7E8"/><circle cx="17.0" cy="-35.0" r="5.4" fill="#FFF7E8"/><circle cx="17.0" cy="35.0" r="5.4" fill="#FFF7E8"/><circle cx="-29.0" cy="-23.0" r="5.4" fill="#FFF7E8"/><circle cx="29.0" cy="-23.0" r="5.4" fill="#FFF7E8"/><circle cx="-29.0" cy="-7.7" r="5.4" fill="#FFF7E8"/><circle cx="29.0" cy="-7.7" r="5.4" fill="#FFF7E8"/><circle cx="-29.0" cy="7.7" r="5.4" fill="#FFF7E8"/><circle cx="29.0" cy="7.7" r="5.4" fill="#FFF7E8"/><circle cx="-29.0" cy="23.0" r="5.4" fill="#FFF7E8"/><circle cx="29.0" cy="23.0" r="5.4" fill="#FFF7E8"/>
+        
+      <rect x="-19.0" y="-25.0" width="38" height="50" rx="5" fill="url(#stampInner)"/>
+      <rect x="-12.5" y="-12.5" width="25.1" height="23.0" rx="3.4" fill="#FFF7E8"/>
+      <path d="M -8.5 -8.5 L 0 0.8 L 8.5 -8.5" fill="none" stroke="#D94A34" stroke-width="3.6" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M -8.5 6.5 L -2 -1.0 M 8.5 6.5 L 2 -1.0" fill="none" stroke="#E45840" stroke-width="2.6" stroke-linecap="round" opacity=".85"/>
+    
+      </g>
+      <!-- big envelope -->
+      <g transform="translate(522 202) rotate(-14)" filter="url(#softShadow)">
+        <rect x="-83" y="-52" width="166" height="104" rx="10" fill="url(#envelopeGrad)"/>
+        <!-- inner folds -->
+        <path d="M -77 45 L -13 -8 M 77 45 L 13 -8" fill="none" stroke="#FFB5A2" stroke-opacity="0.55" stroke-width="5" stroke-linecap="round"/>
+        <path d="M -77 -46 L 0 19 L 77 -46" fill="none" stroke="#FFF7EA" stroke-width="8.5" stroke-linejoin="round" stroke-linecap="round"/>
+        <rect x="-83" y="-52" width="166" height="104" rx="10" fill="none" stroke="#FFD0C2" stroke-opacity="0.5" stroke-width="2.4"/>
+      </g>
+    </g>
+
+    <!-- coral arcs & dots around top -->
+    <g fill="none" stroke="#F36B52" stroke-width="10" stroke-linecap="round">
+      <path d="M 226 192 C 244 174 268 164 292 162"/>
+      <path d="M 562 132 C 580 118 604 112 626 114"/>
+      <path d="M 486 270 C 512 276 540 268 562 254"/>
+      <path d="M 92 520 C 102 530 111 542 118 556"/>
+    </g>
+    <g fill="#F36B52">
+      <circle cx="360" cy="648" r="9"/>
+      <circle cx="492" cy="628" r="6.5"/>
+      <circle cx="508" cy="274" r="6.5"/>
+      <circle cx="190" cy="285" r="5.2"/>
+    </g>
+
+    <!-- white bubbles/dots -->
+    <g fill="#FFFFFF">
+      <circle cx="150" cy="228" r="11"/>
+      <circle cx="232" cy="222" r="6.2"/>
+      <circle cx="72" cy="446" r="5.6"/>
+      <circle cx="356" cy="531" r="8.6"/>
+      <circle cx="485" cy="561" r="6.2"/>
+      <circle cx="668" cy="162" r="5"/>
+      <circle cx="515" cy="82" r="4.2"/>
+      <circle cx="422" cy="806" r="3.6" opacity="0.8"/>
+    </g>
+    <g fill="#F36B52">
+      <circle cx="486" cy="249" r="4.2" opacity="0"/>
+    </g>
+
+    <!-- ===== paper stack ===== -->
+    <g>
+      <!-- soft contact shadow under stack -->
+      <ellipse cx="682" cy="834" rx="276" ry="58" fill="#A02818" opacity="0.34" filter="url(#blur16)"/>
+      <path d="M 429.97 799.07 Q 406.00 789.00 429.22 777.30 L 648.78 666.70 Q 672.00 655.00 696.12 664.71 L 945.88 765.29 Q 970.00 775.00 947.03 787.18 L 728.97 902.82 Q 706.00 915.00 682.03 904.93 Z" fill="#E99B7E" stroke="#E99B7E" stroke-width="12" stroke-linejoin="round"/><path d="M 429.97 790.07 Q 406.00 780.00 429.22 768.30 L 648.78 657.70 Q 672.00 646.00 696.12 655.71 L 945.88 756.29 Q 970.00 766.00 947.03 778.18 L 728.97 893.82 Q 706.00 906.00 682.03 895.93 Z" fill="#F9D5BE" stroke="#F9D5BE" stroke-width="10" stroke-linejoin="round"/><path d="M 429.97 781.07 Q 406.00 771.00 429.22 759.30 L 648.78 648.70 Q 672.00 637.00 696.12 646.71 L 945.88 747.29 Q 970.00 757.00 947.03 769.18 L 728.97 884.82 Q 706.00 897.00 682.03 886.93 Z" fill="#F0AB90" stroke="#F0AB90" stroke-width="12" stroke-linejoin="round"/><path d="M 429.97 772.07 Q 406.00 762.00 429.22 750.30 L 648.78 639.70 Q 672.00 628.00 696.12 637.71 L 945.88 738.29 Q 970.00 748.00 947.03 760.18 L 728.97 875.82 Q 706.00 888.00 682.03 877.93 Z" fill="#FCE0CC" stroke="#FCE0CC" stroke-width="10" stroke-linejoin="round"/><path d="M 429.97 763.07 Q 406.00 753.00 429.22 741.30 L 648.78 630.70 Q 672.00 619.00 696.12 628.71 L 945.88 729.29 Q 970.00 739.00 947.03 751.18 L 728.97 866.82 Q 706.00 879.00 682.03 868.93 Z" fill="#F5B79C" stroke="#F5B79C" stroke-width="12" stroke-linejoin="round"/><path d="M 429.97 754.07 Q 406.00 744.00 429.22 732.30 L 648.78 621.70 Q 672.00 610.00 696.12 619.71 L 945.88 720.29 Q 970.00 730.00 947.03 742.18 L 728.97 857.82 Q 706.00 870.00 682.03 859.93 Z" fill="#FFEBD8" stroke="#FFEBD8" stroke-width="10" stroke-linejoin="round"/><path d="M 429.97 745.07 Q 406.00 735.00 429.22 723.30 L 648.78 612.70 Q 672.00 601.00 696.12 610.71 L 945.88 711.29 Q 970.00 721.00 947.03 733.18 L 728.97 848.82 Q 706.00 861.00 682.03 850.93 Z" fill="#F2AE94" stroke="#F2AE94" stroke-width="12" stroke-linejoin="round"/><path d="M 429.97 736.07 Q 406.00 726.00 429.22 714.30 L 648.78 603.70 Q 672.00 592.00 696.12 601.71 L 945.88 702.29 Q 970.00 712.00 947.03 724.18 L 728.97 839.82 Q 706.00 852.00 682.03 841.93 Z" fill="url(#paperTopFace)" stroke="#FFE9D2" stroke-width="10" stroke-linejoin="round"/>
+      <!-- top sheet details clipped -->
+      <g clip-path="url(#topSheetClip)">
+        <!-- subtle cool reflection on top right -->
+        <path d="M 672 592 L 990 725 L 770 866 L 590 718 Z" fill="#FFFFFF" opacity="0.22"/>
+        <path d="M 784 692 L 978 722 L 762 848 L 662 790 Z" fill="#BFEAF0" opacity="0.24"/>
+        <!-- printed lines -->
+        <path d="M 574 738 L 700 790" fill="none" stroke="#B8E3EA" stroke-width="10" stroke-linecap="round" opacity="0.9"/>
+        <path d="M 606 718 L 726 770" fill="none" stroke="#C5E9EE" stroke-width="10" stroke-linecap="round" opacity="0.68"/>
+        <!-- edge highlight -->
+        <path d="M 429.97 736.07 Q 406.00 726.00 429.22 714.30 L 648.78 603.70 Q 672.00 592.00 696.12 601.71 L 945.88 702.29 Q 970.00 712.00 947.03 724.18 L 728.97 839.82 Q 706.00 852.00 682.03 841.93 Z" fill="none" stroke="#FFFFFF" stroke-opacity="0.85" stroke-width="5"/>
+      </g>
+      <path d="M 429.97 736.07 Q 406.00 726.00 429.22 714.30 L 648.78 603.70 Q 672.00 592.00 696.12 601.71 L 945.88 702.29 Q 970.00 712.00 947.03 724.18 L 728.97 839.82 Q 706.00 852.00 682.03 841.93 Z" fill="none" stroke="#FFE2C4" stroke-width="3" opacity="0.9"/>
+
+      <!-- translucent light wedge from scanner -->
+      <path d="M 622 470 L 954 602 L 936 706 L 628 592 Z" fill="url(#beamGrad)"/>
+      <path d="M 622 470 L 954 602" fill="none" stroke="#FFFFFF" stroke-opacity="0.28" stroke-width="2.5"/>
+
+      <!-- paperclip shadow + paperclip -->
+      <g transform="translate(644 636) rotate(30) scale(1.04)" opacity="0.28" filter="url(#blur6)">
+        <path d="M 34 -20 H -40 A 29 29 0 0 0 -40 38 H 64 A 39 39 0 0 0 64 -40 H -34 A 31 31 0 0 0 -34 22 H 40" fill="none" stroke="#7C1D12" stroke-width="15" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+      <g transform="translate(644 624) rotate(30) scale(1.04)">
+        <path d="M 34 -20 H -40 A 29 29 0 0 0 -40 38 H 64 A 39 39 0 0 0 64 -40 H -34 A 31 31 0 0 0 -34 22 H 40" fill="none" stroke="url(#clipGrad)" stroke-width="14.5" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M 30 -24 H -38" fill="none" stroke="#7FB2E3" stroke-opacity="0.5" stroke-width="3" stroke-linecap="round"/>
+      </g>
+
+      <!-- scanner bar -->
+      <g transform="translate(806 542) rotate(23.5)" opacity="0.32" filter="url(#blur10)">
+        <rect x="-192" y="-32" width="384" height="76" rx="38" fill="#8E2015"/>
+      </g>
+      <g transform="translate(798 520) rotate(23.5)">
+        <rect x="-194" y="-35" width="388" height="70" rx="35" fill="url(#barGrad)"/>
+        <!-- top sheen -->
+        <path d="M -160 -27 C -96 -34 96 -34 160 -27" fill="none" stroke="url(#barTop)" stroke-width="8" stroke-linecap="round"/>
+        <!-- mint light strip glow + strip -->
+        <rect x="-170" y="2" width="340" height="24" rx="12" fill="#8DF2DE" opacity="0.7" filter="url(#blur6)"/>
+        <rect x="-170" y="3" width="340" height="22" rx="11" fill="url(#mintStrip)"/>
+        <rect x="-152" y="6" width="304" height="5" rx="2.5" fill="#FFFFFF" opacity="0.62"/>
+        <!-- casing outline hint -->
+        <rect x="-193" y="-34" width="386" height="68" rx="34" fill="none" stroke="#7FAEE0" stroke-opacity="0.24" stroke-width="2"/>
+      </g>
+
+      <!-- sparkles inside beam -->
+      <g fill="#FFFFFF">
+        <circle cx="842" cy="612" r="4" opacity="0.75"/>
+        <circle cx="916" cy="648" r="3" opacity="0.55"/>
+        <circle cx="878" cy="690" r="4.6" opacity="0.55"/>
+        <circle cx="758" cy="598" r="2.6" opacity="0.6"/>
+      </g>
+    </g>
+
+    <!-- foreground small dots -->
+    <g fill="#FFFFFF">
+      <circle cx="480" cy="596" r="7"/>
+      <circle cx="266" cy="560" r="3.6" opacity="0.7"/>
+      <circle cx="128" cy="462" r="3.2" opacity="0.65"/>
+      <circle cx="798" cy="920" r="4" opacity="0.45"/>
+    </g>
+    <g fill="#FFE4D8">
+      <circle cx="386" cy="720" r="4.2" opacity="0.8"/>
+      <circle cx="728" cy="900" r="5" opacity="0.5"/>
+    </g>
+  </g>
+</svg>

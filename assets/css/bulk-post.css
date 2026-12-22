@@ -1,0 +1,328 @@
+/* ============================================================================
+ * 23BULK POST — ส่วนต่อเติมเฉพาะโปรแกรมใบฝากรวม (standalone prototype)
+ * ----------------------------------------------------------------------------
+ * ใช้ร่วมกับ app.css + bulk-pos.css + themes.css ของ CA POST:
+ *   1) ปุ่มบนหัวหน้าหลัก (ผู้ฝากส่ง preset / ตั้งค่า)
+ *   2) หน้าใบฝากรวม (doc dialog) — เต็มจอ 2 คอลัมน์ + ตัวอย่างกระดาษ A4
+ *   3) หน้าต่าง preset ผู้ฝากส่ง + หน้าต่างตั้งค่า
+ * ========================================================================== */
+
+/* --------------------------------------------------------------------------
+ * 1) หัวหน้าหลัก — ปุ่ม preset ผู้ฝากส่ง + ตั้งค่า
+ * -------------------------------------------------------------------------- */
+.bulk-top-actions {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  flex: 0 0 auto;
+}
+.bulk-top-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  max-width: 330px;
+  min-height: 38px;
+  padding: 6px 10px;
+  border: 1px solid var(--line);
+  border-radius: 11px;
+  background: #ffffff;
+  color: var(--ink);
+  font: inherit;
+  font-size: 0.8rem;
+  font-weight: 700;
+  line-height: 1.3;
+  white-space: nowrap;
+  cursor: pointer;
+  transition: border-color 0.15s ease, background-color 0.15s ease, box-shadow 0.15s ease;
+}
+.bulk-top-btn:hover {
+  border-color: #cfc8b9;
+  background: #fdfcf9;
+  box-shadow: 0 4px 10px -8px rgba(22, 33, 58, 0.45);
+}
+.bulk-top-btn:focus-visible { outline: 3px solid var(--brand); outline-offset: 2px; }
+.bulk-top-btn .icon { width: 16px; height: 16px; flex: 0 0 auto; color: var(--ink-2); }
+.bulk-top-btn-label { color: var(--muted); font-weight: 600; white-space: nowrap; }
+.bulk-sender-btn { background: #fffdf8; border-color: #e6d7bb; }
+.bulk-sender-btn strong {
+  min-width: 0;
+  max-width: 240px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  font-weight: 800;
+  color: var(--ink);
+}
+.bulk-sender-btn .bulk-top-chev { width: 13px; height: 13px; color: #8a8172; stroke-width: 2.4; }
+.bulk-top-preset-dot {
+  flex: 0 0 auto;
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #0f7b4f;
+  box-shadow: 0 0 0 2px rgba(15, 123, 79, 0.16);
+}
+.bulk-top-preset-dot[hidden] { display: none !important; }
+
+/* --------------------------------------------------------------------------
+ * 2) หน้าใบฝากรวม (doc dialog) — เต็มจอ
+ * -------------------------------------------------------------------------- */
+dialog.bulk-doc-dialog {
+  width: 100vw;
+  height: 100dvh;
+  max-width: none;
+  max-height: none;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: #f1efe9;
+  color: var(--ink);
+  overflow: hidden;
+}
+dialog.bulk-doc-dialog[open] { display: flex; }
+dialog.bulk-doc-dialog::backdrop { background: rgba(12, 18, 32, 0.58); }
+
+.bulk-doc-shell {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  height: 100%;
+  min-height: 0;
+  background: #f1efe9;
+}
+.bulk-doc-head {
+  flex: 0 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px 14px;
+  flex-wrap: wrap;
+  min-height: 64px;
+  padding: 9px 18px;
+  background: #ffffff;
+  border-bottom: 1px solid var(--line);
+}
+.bulk-doc-head-left {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-width: 0;
+  flex: 1 1 420px;
+}
+.bulk-doc-back { flex: 0 0 auto; min-height: 40px; padding: 7px 11px; border-radius: 11px; font-size: 0.84rem; gap: 5px; }
+.bulk-doc-back .icon { width: 16px; height: 16px; }
+.bulk-doc-mark {
+  display: grid;
+  place-items: center;
+  width: 38px;
+  height: 38px;
+  flex: 0 0 auto;
+  border-radius: 11px;
+  background: linear-gradient(180deg, #ffd77c 0%, #f2b23e 100%);
+  color: #2b1a02;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.5);
+}
+.bulk-doc-mark .icon { width: 20px; height: 20px; stroke-width: 2; }
+.bulk-doc-title-wrap { min-width: 0; }
+.bulk-doc-title {
+  margin: 0;
+  font-size: 1.08rem;
+  font-weight: 800;
+  line-height: 1.25;
+  letter-spacing: 0.005em;
+  white-space: nowrap;
+}
+.bulk-doc-title small {
+  margin-left: 5px;
+  font-size: 0.7rem;
+  font-weight: 700;
+  color: #8a6a2b;
+  letter-spacing: 0.01em;
+}
+.bulk-doc-sub {
+  margin: 1px 0 0;
+  font-size: 0.76rem;
+  line-height: 1.4;
+  color: var(--muted);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.bulk-doc-head-actions { display: flex; align-items: center; gap: 8px; flex: 0 0 auto; flex-wrap: wrap; }
+.bulk-doc-head-actions .btn { min-height: 42px; border-radius: 11px; padding: 8px 13px; font-size: 0.86rem; gap: 6px; }
+.bulk-doc-head-actions .bulk-doc-print {
+  min-height: 46px;
+  padding: 9px 17px;
+  font-size: 0.95rem;
+  font-weight: 800;
+  box-shadow: 0 10px 20px -12px rgba(200, 16, 46, 0.7);
+}
+.bulk-doc-head-actions .bulk-doc-print .icon { width: 18px; height: 18px; }
+
+.bulk-doc-body {
+  flex: 1 1 auto;
+  min-height: 0;
+  display: grid;
+  grid-template-columns: 330px minmax(0, 1fr);
+  border-top: 1px solid #d9d4c9;
+}
+.bulk-doc-side {
+  /* ใช้สไตล์เดียวกับ .receipt-a4-side เดิม (เลื่อนได้เอง) */
+  background: #fffdf9;
+  border-right: 1px solid #dedad0;
+}
+.bulk-doc-preview {
+  min-width: 0;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  background: #e9e5dc;
+}
+.bulk-doc-preview .receipt-a4-stage { overscroll-behavior: contain; }
+
+.doc-sum-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+.doc-sum-list li {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 6px 9px;
+  border: 1px solid #e6e2d8;
+  border-radius: 9px;
+  background: #ffffff;
+  font-size: 0.78rem;
+  line-height: 1.4;
+  color: #4b5366;
+}
+.doc-sum-list li strong { font-weight: 800; color: var(--ink); font-variant-numeric: tabular-nums; white-space: nowrap; }
+.doc-sum-list li.is-total { border-color: #efc98f; background: #fff8ea; color: #7a4206; }
+.doc-sum-list li.is-total strong { font-size: 0.96rem; color: #8a4708; }
+
+/* --------------------------------------------------------------------------
+ * 3) หน้าต่าง preset ผู้ฝากส่ง + หน้าต่างตั้งค่า
+ * -------------------------------------------------------------------------- */
+dialog.modal.bulk-sender-modal { width: min(560px, calc(100vw - 28px)); }
+.bulk-sender-modal .a4-preset-select { min-height: 40px; padding: 7px 10px; font-size: 0.86rem; }
+.bulk-sender-modal .input,
+.bulk-settings-modal .input { min-height: 44px; padding: 8px 12px; font-size: 0.92rem; border-radius: 11px; }
+.bulk-sender-modal textarea.input,
+.bulk-settings-modal textarea.input { height: auto; min-height: 86px; resize: vertical; line-height: 1.5; }
+
+dialog.modal.bulk-settings-modal { width: min(700px, calc(100vw - 28px)); }
+.bulk-settings-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 10px 12px;
+  align-items: start;
+}
+.bulk-settings-span { grid-column: 1 / -1; }
+.bulk-settings-origin-note {
+  display: flex;
+  align-items: flex-start;
+  gap: 5px;
+  align-self: stretch;
+  padding: 8px 9px;
+  border: 1px dashed #cfc8b9;
+  border-radius: 10px;
+  background: #f7f5ef;
+  font-size: 0.72rem;
+  line-height: 1.45;
+  color: #6f685c;
+}
+.bulk-settings-origin-note .icon { width: 14px; height: 14px; flex: 0 0 auto; margin-top: 2px; color: #8a4708; }
+.bulk-settings-fuel { gap: 8px; }
+.bulk-settings-fuel-row {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 8px;
+}
+.bulk-settings-amount { max-width: 220px; }
+.bulk-settings-modal code {
+  padding: 1px 5px;
+  border-radius: 5px;
+  background: #f1eee6;
+  font-family: var(--mono);
+  font-size: 0.92em;
+  color: #3c4351;
+}
+
+/* --------------------------------------------------------------------------
+ * Responsive
+ * -------------------------------------------------------------------------- */
+@media (max-width: 1280px) {
+  .bulk-page .pos-clock { display: none; }
+}
+@media (max-width: 1160px) {
+  .bulk-top-btn-label { display: none; }
+  .bulk-sender-btn strong { max-width: 150px; }
+}
+@media (max-width: 960px) {
+  .bulk-doc-body { grid-template-columns: 290px minmax(0, 1fr); }
+  .bulk-doc-back span { display: none; }
+}
+@media (max-width: 820px) {
+  .bulk-doc-body {
+    grid-template-columns: 1fr;
+    overflow-y: auto;
+  }
+  .bulk-doc-side {
+    overflow: visible;
+    border-right: 0;
+    border-bottom: 1px solid #dedad0;
+  }
+  .bulk-doc-preview { min-height: 78vh; }
+  .bulk-doc-preview .receipt-a4-stage { overflow: auto; }
+  .bulk-doc-head { padding: 8px 12px; }
+  .bulk-doc-head-actions { flex: 1 1 100%; justify-content: flex-end; }
+  .bulk-settings-grid,
+  .bulk-settings-fuel-row { grid-template-columns: 1fr; }
+  .bulk-settings-amount { max-width: none; }
+}
+@media (max-width: 760px) {
+  .bulk-page .bulk-top { padding: 8px 12px; gap: 8px; }
+  .bulk-page .bulk-top-right { gap: 6px; }
+  .bulk-page .origin-chip { display: none; }
+  .bulk-page .bulk-title-wrap p { display: none; }
+  .bulk-sender-btn strong { max-width: 112px; }
+  .bulk-top-btn { padding: 6px 8px; }
+  .bulk-doc-title small { display: none; }
+  .bulk-doc-title { font-size: 0.98rem; }
+}
+@media (max-width: 560px) {
+  /* เดิม CA POST ซ่อนแถบขวาทั้งหมดบนจอ <=560 — โปรแกรมนี้ต้องเก็บปุ่มผู้ฝากส่ง/ตั้งค่าไว้ */
+  .bulk-page .bulk-top { flex-wrap: wrap; row-gap: 6px; }
+  .bulk-page .bulk-top-left { flex: 1 1 100%; }
+  .bulk-page .bulk-top-right {
+    display: flex;
+    flex: 1 1 100%;
+    width: 100%;
+    justify-content: flex-start;
+    gap: 6px;
+  }
+  .bulk-page .bulk-top-actions { width: 100%; }
+  .bulk-page .bulk-sender-btn { flex: 1 1 auto; max-width: none; min-width: 0; }
+  .bulk-page .bulk-sender-btn strong { flex: 1 1 auto; max-width: none; }
+  .bulk-page .bulk-top-btn#topSettingsBtn { flex: 0 0 auto; padding: 6px 10px; }
+  .bulk-page .bulk-top-btn#topSettingsBtn .bulk-top-btn-label { display: inline; }
+  /* ตารางยังเลื่อนซ้าย–ขวาได้เอง — ย่อส่วนอื่นให้ตารางมีพื้นที่มากขึ้น */
+  .bulk-page .bulk-fee-flags-note { display: none; }
+  .bulk-page .bstat-sub { display: none; }
+  .bulk-page .bulk-foot { padding: 8px 10px 9px; gap: 6px; }
+}
+@media (max-width: 440px) {
+  .bulk-doc-back { display: none; }
+  .bulk-sender-btn .bulk-top-chev { display: none; }
+  .bulk-doc-head-actions .btn { flex: 1 1 auto; justify-content: center; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  dialog.modal[open] { animation: none; }
+}

@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
+  <title id="title">Beluga Post &amp; Copy Center</title>
+  <desc id="desc">ไอคอนย่อขนาดเล็ก (16/24/32 px) ของร้าน Beluga Post &amp; Copy Center — ซูมเบลูกา + ซองจดหมาย + ปึกกระดาษ/แถบสแกน ให้อ่านชัดบน title bar และ taskbar ของ Windows</desc>
+  <defs>
+    <clipPath id="tileClip"><path d="M 300 16 L 724 16 C 842 16 902 34 952 92 C 996 143 1008 196 1008 300 L 1008 724 C 1008 842 990 902 932 952 C 881 996 828 1008 724 1008 L 300 1008 C 182 1008 122 990 72 932 C 28 881 16 828 16 724 L 16 300 C 16 182 34 122 92 72 C 143 28 196 16 300 16 Z"/></clipPath>
+    <clipPath id="whaleClip"><path d="M 36 240 C 32 260 40 284 62 300 C 68 305 74 310 80 315 C 82 344 92 365 108 384 C 128 420 172 444 230 451 C 286 458 336 444 374 420 C 398 404 418 374 432 344 C 440 326 446 306 447 290 C 450 276 447 263 438 257 C 426 250 414 252 404 245 C 396 224 368 210 340 214 C 302 218 264 242 228 274 C 200 300 170 318 148 315 C 163 296 167 264 160 238 C 142 251 120 265 97 273 C 78 262 54 254 36 240 Z"/></clipPath>
+    <linearGradient id="coralBase" x1="0" y1="0" x2="0.85" y2="1">
+      <stop offset="0" stop-color="#FF9174"/><stop offset="0.45" stop-color="#F8664D"/><stop offset="1" stop-color="#E24A32"/>
+    </linearGradient>
+    <linearGradient id="oceanGrad" x1="0.05" y1="0" x2="0.8" y2="1">
+      <stop offset="0" stop-color="#0B4F86"/><stop offset="0.45" stop-color="#1183AC"/><stop offset="1" stop-color="#3FC0CE"/>
+    </linearGradient>
+    <linearGradient id="whaleWhite" x1="0.1" y1="0" x2="0.9" y2="1">
+      <stop offset="0" stop-color="#FFFFFF"/><stop offset="1" stop-color="#EEFAFA"/>
+    </linearGradient>
+    <linearGradient id="bellyGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#D4F3EE"/><stop offset="1" stop-color="#9CDFDD"/>
+    </linearGradient>
+    <linearGradient id="envGrad" x1="0.1" y1="0" x2="0.9" y2="1">
+      <stop offset="0" stop-color="#FF8B70"/><stop offset="1" stop-color="#ED4B34"/>
+    </linearGradient>
+    <linearGradient id="paperGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFFEF7"/><stop offset="1" stop-color="#FFE2BE"/>
+    </linearGradient>
+    <linearGradient id="barGrad" x1="0.15" y1="0" x2="0.8" y2="1">
+      <stop offset="0" stop-color="#2E62A0"/><stop offset="0.45" stop-color="#184777"/><stop offset="1" stop-color="#0B2A4E"/>
+    </linearGradient>
+  </defs>
+  <g clip-path="url(#tileClip)">
+    <!-- coral base -->
+    <rect x="0" y="0" width="1024" height="1024" fill="url(#coralBase)"/>
+
+    <!-- ocean (top-left ~ two thirds) -->
+    <path d="M -20 -20 H 1044 V 392 C 840 400 664 462 540 590 C 448 686 330 774 190 826 C 110 856 40 866 -20 872 Z" fill="url(#oceanGrad)"/>
+
+    <!-- big flow ribbon under whale -->
+    <path d="M 150 560 C 250 660 420 700 600 620" fill="none" stroke="#FFFFFF" stroke-opacity="0.42" stroke-width="42" stroke-linecap="round"/>
+
+    <!-- white wave ribbon along ocean/coral boundary -->
+    <path d="M 1044 392 C 840 400 664 462 540 590 C 448 686 330 774 190 826 C 138 845 86 858 34 864" fill="none" stroke="#FFFFFF" stroke-width="74" stroke-linecap="round"/>
+
+    <!-- beluga whale (zoom-in from main icon) -->
+    <g transform="translate(58 34) scale(1.36)">
+      <path d="M 36 240 C 32 260 40 284 62 300 C 68 305 74 310 80 315 C 82 344 92 365 108 384 C 128 420 172 444 230 451 C 286 458 336 444 374 420 C 398 404 418 374 432 344 C 440 326 446 306 447 290 C 450 276 447 263 438 257 C 426 250 414 252 404 245 C 396 224 368 210 340 214 C 302 218 264 242 228 274 C 200 300 170 318 148 315 C 163 296 167 264 160 238 C 142 251 120 265 97 273 C 78 262 54 254 36 240 Z" fill="url(#whaleWhite)"/>
+      <g clip-path="url(#whaleClip)">
+        <path d="M 70 314 C 92 386 178 436 268 442 C 342 446 400 392 446 300 L 474 524 L 240 524 L 60 444 Z" fill="url(#bellyGrad)" opacity="0.95"/>
+        <ellipse cx="336" cy="250" rx="66" ry="30" fill="#FFFFFF" opacity="0.6"/>
+      </g>
+      <!-- flipper -->
+      <path d="M 336 420 C 362 426 386 446 388 474 C 388 498 362 516 330 523 C 336 495 334 460 316 432 Z" fill="#EFFBFB"/>
+      <path d="M 346 450 C 372 464 386 482 378 500 C 370 512 352 518 336 521 C 350 502 355 476 346 450 Z" fill="#C7ECE8" opacity="0.72"/>
+      <!-- eye + highlight -->
+      <circle cx="338" cy="313" r="15.5" fill="#0E3A66"/>
+      <circle cx="343.5" cy="306" r="5.2" fill="#FFFFFF"/>
+      <!-- smile -->
+      <path d="M 356 322 C 384 337 417 330 441 303" fill="none" stroke="#0E3A66" stroke-width="9" stroke-linecap="round"/>
+      <!-- spout -->
+      <path d="M 316 212 C 298 178 268 150 228 132 C 272 130 312 154 340 198 Z" fill="#EAFBF9" opacity="0.95"/>
+      <path d="M 330 214 C 318 170 290 114 254 72 C 302 94 340 150 352 206 Z" fill="#F6FEFD"/>
+      <path d="M 346 213 C 354 178 378 146 412 124 C 388 152 370 184 362 216 Z" fill="#F6FEFD"/>
+      <circle cx="260" cy="92" r="9" fill="#E9FBFA"/>
+      <circle cx="300" cy="54" r="6" fill="#DFF8F7"/>
+      <circle cx="356" cy="72" r="7" fill="#DFF8F7"/>
+      <circle cx="396" cy="98" r="5" fill="#E8FBFA"/>
+    </g>
+
+    <!-- envelope (top-right) -->
+    <g transform="translate(838 196) rotate(-13) scale(1.65)">
+      <rect x="-86" y="-56" width="172" height="112" rx="12" fill="url(#envGrad)"/>
+      <path d="M -80 48 L -14 -8 M 80 48 L 14 -8" fill="none" stroke="#FFB7A4" stroke-opacity="0.55" stroke-width="6" stroke-linecap="round"/>
+      <path d="M -80 -48 L 0 21 L 80 -48" fill="none" stroke="#FFF9EF" stroke-width="11" stroke-linejoin="round" stroke-linecap="round"/>
+    </g>
+    <!-- small white stamp above whale head -->
+    <g transform="translate(694 128) rotate(10)">
+      <rect x="-34" y="-40" width="68" height="80" rx="10" fill="#FFF8EA"/>
+      <rect x="-21" y="-24" width="42" height="46" rx="6" fill="#F8674E"/>
+      <path d="M -12 -10 L 0 4 L 12 -10" fill="none" stroke="#FFF8EA" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+    </g>
+
+    <!-- papers + scanner bar (bottom-right) -->
+    <g transform="translate(784 796) rotate(-17)">
+      <rect x="-232" y="-92" width="464" height="230" rx="30" fill="#F1A98A" transform="translate(0 42)"/>
+      <rect x="-232" y="-92" width="464" height="230" rx="30" fill="#F8CDB0" transform="translate(0 22)"/>
+      <rect x="-232" y="-92" width="464" height="230" rx="30" fill="url(#paperGrad)"/>
+      <path d="M -120 20 H 120 M -120 64 H 40" stroke="#B9E4EC" stroke-width="18" stroke-linecap="round" fill="none"/>
+    </g>
+    <g transform="translate(820 632) rotate(-20)">
+      <rect x="-205" y="-36" width="410" height="76" rx="38" fill="url(#barGrad)"/>
+      <rect x="-168" y="3" width="336" height="24" rx="12" fill="#9DF3E2"/>
+      <path d="M -170 -16 C -80 -25 80 -25 170 -16" fill="none" stroke="#9AC6F0" stroke-opacity="0.6" stroke-width="8" stroke-linecap="round"/>
+    </g>
+
+    <!-- sparkles -->
+    <g fill="#FFFFFF">
+      <circle cx="240" cy="690" r="16" opacity="0.85"/>
+      <circle cx="420" cy="770" r="10" opacity="0.6"/>
+      <circle cx="96" cy="456" r="9" opacity="0.65"/>
+      <circle cx="644" cy="310" r="9" opacity="0.75"/>
+    </g>
+  </g>
+</svg>
