@@ -8,6 +8,18 @@
 
 ---
 
+## ดาวน์โหลดแบบ Portable (ไม่ต้องติดตั้ง Node.js)
+
+ไปที่ **[Releases](https://github.com/fiwflash/23bulk_post/releases/latest)** แล้วดาวน์โหลดไฟล์ **`23BULK-POST-portable-v0.1.0.rar`**
+
+1. แตกไฟล์ `.rar` ทั้งหมด (จะได้โฟลเดอร์ `23bulk_post\` ที่มี `runtime\node\node.exe` อยู่ข้างใน)
+2. ดับเบิล **`23bulk_post\start-bulk.bat`** — ใช้งานได้ทันที ไม่ต้องติดตั้ง Node.js หรือโปรแกรมอื่น
+3. ย้าย/คัดลอกทั้งโฟลเดอร์ไป USB หรือคอมเครื่องอื่นได้เลย (ข้อมูลอยู่ใน `data\` ข้างโปรแกรม)
+
+> ไฟล์ `.rar` นี้เป็น **Release asset** แยกจากตัว Git repo (ไม่ทำให้ repo บวม) — ใน repo มีเฉพาะซอร์สโค้ด ส่วน `runtime\node\node.exe` จะอยู่ในไฟล์ portable นี้เท่านั้น
+
+---
+
 ## เปิดโปรแกรม
 
 1. ดับเบิลคลิก **`start-bulk.bat`**
